@@ -1,22 +1,14 @@
 [[[https://raw.githubusercontent.com/0x47d/0x47d/v0.1-alpha.1/wiki/img/8A4500.png|alt="urbit.sh"|height=210px|width=210px]]](https://47d.co)
 
 # Knowledge Base
-### [[Home]]
+### [Home](https://github.com/0x47d/0x47d/wiki)
 
-## ΔOS
-* __boot__
-  - [`init.lz`](https://github.com/DeSantisInc/DeOS/wiki/Δ:boot:init)
-  - [`python.lz`](https://github.com/DeSantisInc/DeOS/wiki/Δ:boot:python)
-* __src__
-  - [`example.sh`](https://github.com/DeSantisInc/DeOS/wiki/Δ:src:example)
-  - [`hello.c`](https://github.com/DeSantisInc/DeOS/wiki/Δ:src:hello:c)
-  - [`hello.py`](https://github.com/DeSantisInc/DeOS/wiki/Δ:src:hello:py)
-  - [`logger.py`](https://github.com/DeSantisInc/DeOS/wiki/Δ:src:logger)
-* [`.deosrc`](https://github.com/DeSantisInc/DeOS/wiki/Δ:.deosrc)
-* [`.editorconfig`](https://github.com/DeSantisInc/DeOS/wiki/Δ:.editorconfig)
-* [`.gitignore`](https://github.com/DeSantisInc/DeOS/wiki/Δ:.gitignore)
-* [`.nvmrc`](https://github.com/DeSantisInc/DeOS/wiki/Δ:.nvmrc)
-* [`.travis.yml`](https://github.com/DeSantisInc/DeOS/wiki/Δ:.travis)
-* [`Makefile`](https://github.com/DeSantisInc/DeOS/wiki/Δ:makefile)
-* [`Vagrantfile`](https://github.com/DeSantisInc/DeOS/wiki/Δ:vagrantfile)
-* [`bootstrap.sh`](https://github.com/DeSantisInc/DeOS/wiki/Δ:bootstrap)
+## Modules
+* __[47d.co](https://github.com/0x47d/47d.co/wiki)__
+* __[47d.me](https://github.com/0x47d/47d.me/wiki)__
+* __[bitcoin.sh](https://github.com/0x47d/bitcoin.sh/wiki)__
+* __[code.news](https://github.com/0x47d/code.news/wiki)__
+* __[hacker.show](https://github.com/0x47d/hacker.show/wiki)__
+* __[taoptr.com](https://github.com/0x47d/taoptr.com/wiki)__
+* __[urbit.news](https://github.com/0x47d/urbit.news/wiki)__
+* __[xbt.news](https://github.com/0x47d/xbt.news/wiki)__
