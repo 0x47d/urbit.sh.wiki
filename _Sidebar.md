@@ -1,5 +1,11 @@
 [[[https://urbit.sh/logo.png|alt="urbit.sh"|height=210px|width=210px]]](https://urbit.sh/)
 #### [Groups](https://github.com/orgs/0x47d/teams)
+#### Home
+- [`b17c01n`](https://github.com/b17c01n)
+- [`bitcoinsh`](https://github.com/bitcoinsh)
+- [`codenews`](https://github.com/codenews)
+- [`n3w5`](https://github.com/n3w5)
+- [`xbtnews`](https://github.com/xbtnews)
 #### [Milestones](https://github.com/0x47d/atd.id/milestones?direction=asc&sort=due_date&state=open)
 #### [Projects](https://github.com/orgs/0x47d/projects?query=is%3Aopen+sort%3Aname-asc)
 #### [Repos](https://github.com/0x47d)
