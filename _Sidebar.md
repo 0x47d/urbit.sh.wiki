@@ -11,3 +11,6 @@
 - [`urbit.news`](https://github.com/0x47d/urbit.news/wiki)
 - [`urbit.sh`](https://github.com/0x47d/urbit.sh/wiki)
 #### [Users](https://github.com/orgs/0x47d/people)
+- [`47d`](https://github.com/47d)
+- [`desantis`](https://github.com/desantis)
+- [`dongcarl`](https://github.com/dongcarl)
